@@ -1,2 +1,11 @@
-# FRESHBITE
-FreshBite is a responsive online food ordering website built with HTML, CSS and JavaScript. Users can browse restaurants, filter by cuisine, rating and price, and explore menus with dietary tags such as Veg, Non-Veg, Vegan and Gluten-Free. They can add dishes to a cart, apply coupons, choose a delivery time and place an order with simulated payment. The site also offers order tracking, customer reviews, a wishlist, order history and saved addresses, all without a database.
+# FreshBite
+Online food ordering website built with HTML, CSS and JavaScript.
+
+## Features
+Restaurant listing with filters, menus with dietary tags, dish pages with ingredients and nutrition, cart with quantity and coupons (FRESH10, WELCOME50), checkout with delivery time and simulated payment, order tracking (simulated), reviews, wishlist, order history, saved addresses and simulated login.
+
+## Run
+Open `index.html` in a browser.
+
+## Limitations
+Login and payment are simulated. Data is stored in the browser.
